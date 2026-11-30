@@ -1,60 +1,43 @@
-# \# project-euler-solutions
+# Project Euler Solutions
 
-Mathematical problem solving and algorithmic implementations using Python.
+## About
 
+This repository contains my solutions to [Project Euler](https://projecteuler.net/) problems, implemented using Python.
 
+The main goal is to strengthen my skills in mathematical problem solving, algorithm design, and programming through practical challenges.
 
-\## About
-
-
-
-This repository contains my solutions to Project Euler problems,
-
-implemented using Python.
-
-
-
-The main goal is to improve my skills in mathematical problem solving,
-
-algorithm design, and programming.
-
-
-
-\## Completed Problems
-
-
+## Completed Problems
 
 | Problem | Title | Language | Status |
-
 |---|---|---|---|
-
 | 001 | Multiples of 3 or 5 | Python | Completed |
-
 | 002 | Even Fibonacci Numbers | Python | Completed |
+| 003 | Largest Prime Factor | Python | Completed |
 
-
-
-\## Repository Structure
-
-
+## Repository Structure
 
 ```text
-
 project-euler-solutions/
-
 │
-
 ├── README.md
-
+│
 └── solutions/
-
-&#x20;   ├── problem\_001.py
-
-&#x20;   └── problem\_002.py
-
+    ├── problem_001.py
+    ├── problem_002.py
+    └── problem_003.py
 ```
 
+## Technologies & Concepts
 
+- Python
+- Number Theory
+- Prime Numbers and Prime Factorization
+- Algorithm Design
+- Computational Thinking
 
+## Progress
 
+**3 problems completed.**
+
+This repository will be updated as I solve more Project Euler problems and explore different mathematical and computational approaches.
 
